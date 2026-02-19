@@ -1,0 +1,23 @@
+# Dependencias (Cubre raíz, front y back)
+node_modules/
+**/node_modules/
+package-lock.json
+yarn.lock
+
+# Producción
+dist/
+build/
+
+# Variables de entorno (CRÍTICO)
+.env
+**/.env
+.env.*
+
+# Logs y SO
+*.log
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
